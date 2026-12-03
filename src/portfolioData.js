@@ -4,7 +4,7 @@ export const PROFILE = {
   tagline: 'Technical Support, IT Operations & Visual Design',
   objective:
     'To build a fulfilling career by leveraging my abilities and determination, contributing to impactful projects while consistently advancing my knowledge and expertise.',
-  portraitPath: '/assets/frances_portrait.jpg',
+  portraitPath: '/assets/Aresumepic.png',
   resumePdfPath: '/assets/aistudio/2026_UPDATED_RESUME_-_CEDILLO_b8676dd1.pdf',
   contact: {
     phones: ['0995-388-0254', '0945-561-7661'],
