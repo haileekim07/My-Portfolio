@@ -4,8 +4,8 @@ export const PROFILE = {
   tagline: 'Technical Support, IT Operations & Visual Design',
   objective:
     'To build a fulfilling career by leveraging my abilities and determination, contributing to impactful projects while consistently advancing my knowledge and expertise.',
-  portraitPath: '/assets/Aresumepic.png',
-  resumePdfPath: '/assets/aistudio/2026_UPDATED_RESUME_-_CEDILLO_b8676dd1.pdf',
+  portraitPath: './assets/Aresumepic.png',
+  resumePdfPath: './assets/aistudio/2026_UPDATED_RESUME_-_CEDILLO_b8676dd1.pdf',
   contact: {
     phones: ['0995-388-0254', '0945-561-7661'],
     email: 'cedillolian04@gmail.com',
@@ -125,7 +125,8 @@ export const EXPERIENCES = [
     tools: ['Order Accuracy', 'Team Coordination', 'Hygiene & Safety Standards'],
   },
   {
-    id: 'staffers-immersion',
+    id:
+      'staffers-immersion',
     period: '02/2019 - 03/2019',
     role: 'Work Immersion',
     organization: 'Staffers Provider of Asia, Inc.',
